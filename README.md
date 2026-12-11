@@ -2,7 +2,7 @@
 
 MVP de ingesta de telemetría de **AgroTrack**: nodos ESP32 (Arduino) envían temperatura, humedad y posición GPS por HTTPS a **Amazon API Gateway**, una **AWS Lambda** en Python valida cada mensaje y lo guarda en **Amazon DynamoDB**.
 
-> Sin hardware físico: el firmware se ejecutó en el simulador **Wokwi** (ESP32 DevKit) con `SIMULATION = 1`, que genera los valores del SHT31 y del GPS. La conexión Wi-Fi, la hora NTP, el JSON y el POST HTTPS con validación del certificado son reales. Autorizado por el docente.
+> Sin hardware físico: el firmware se ejecutó en el simulador **Wokwi** (ESP32 DevKit) con `SIMULATION = 1`, que genera los valores del SHT31 y del GPS. La conexión Wi-Fi, la hora NTP, el JSON y el POST HTTPS con validación del certificado son reales.
 
 ## Arquitectura
 
