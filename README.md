@@ -94,3 +94,4 @@ En Wokwi se usan `diagram.json` y `libraries.txt` de `firmware/wokwi/` y la red 
 - Nodo `AGT-ESP32-001` (envío `ENV-2026-001`) y nodo `AGT-ESP32-002` (envío `ENV-2026-002`) ejecutados en Wokwi: cada medición recibió `HTTP 201` y quedó en `Telemetry`, ordenada por `timestamp` dentro de su envío.
 - Pruebas con curl: válido 201, reintento 200 (sin duplicar), JSON mal formado 400, humedad fuera de rango 400, token incorrecto 403, sin token 401, token de otro dispositivo 403. Ninguno de los mensajes rechazados se guardó.
 - En el simulador el reloj del ESP32 avanza más lento que el real, por eso `timestamp` (captura) queda uno o dos minutos antes que `received_at` (recepción en la Lambda); ambos se guardan por separado.
+- Presupuesto mensual `agrotrack-presupuesto-mensual` de 5 USD en AWS Budgets, con aviso por correo al 80 % del gasto real y al 100 % del pronosticado ([captura](docs/presupuesto_aws.png)).
